@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Signup & Signin Project</title>
+
+<!-- BOOTSTRAP -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- FONT AWESOME -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<!--external css-->
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="card-box">
+
+  <!-- SIGNUP -->
+  <div id="signupPage">
+
+    <h3 class="text-center mb-4">Sign Up</h3>
+
+    <form id="signupForm">
+
+      <div class="mb-3">
+        <input class="form-control" id="fullName" placeholder="Full Name">
+      </div>
+
+      <div class="mb-3">
+        <input class="form-control" id="signupEmail" placeholder="Email">
+      </div>
+      <div class="row g-2 mb-3">
+        <div class="col">
+          <input class="form-control" id="phone" placeholder="Phone">
+        </div>
+        <div class="col">
+          <input class="form-control" id="city" placeholder="City">
+        </div>
+      </div>
+
+      <div class="mb-3 password-box">
+        <input type="password" class="form-control" id="password" placeholder="Password">
+        <i class="fa fa-eye" onclick="toggle('password')"></i>
+      </div>
+
+      <div class="mb-3 password-box">
+        <input type="password" class="form-control" id="confirm" placeholder="Confirm Password">
+        <i class="fa fa-eye" onclick="toggle('confirm')"></i>
+      </div>
+
+      <button class="btn btn-primary w-100">Sign Up</button>
+
+      <p class="text-center mt-3">
+        Already have account?
+        <a href="#" onclick="showSignIn()">Sign In</a>
+      </p>
+
+    </form>
+  </div>
+
+  <!-- SIGNIN -->
+  <div id="signinPage" class="hidden">
+
+    <h3 class="text-center mb-4">Sign In</h3>
+
+    <form id="signinForm">
+
+      <div class="mb-3">
+        <input class="form-control" id="loginEmail" placeholder="Email">
+      </div>
+
+      <div class="mb-3 password-box">
+        <input type="password" class="form-control" id="loginPassword" placeholder="Password">
+        <i class="fa fa-eye" onclick="toggle('loginPassword')"></i>
+      </div>
+
+      <button class="btn btn-primary w-100">Sign In</button>
+
+      <p class="text-center mt-3">
+        New user?
+        <a href="#" onclick="showSignUp()">Create Account</a>
+      </p>
+
+    </form>
+  </div>
+
+  <!-- TRAVEL PAGE -->
+  <div id="travelPage" class="hidden text-center">
+
+    <h4 id="welcomeText" class="mb-3">Welcome</h4>
+
+    <button class="btn btn-danger btn-sm" onclick="logout()">Logout</button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
